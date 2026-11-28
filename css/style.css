@@ -1,0 +1,250 @@
+/* =====================================================================
+   GLOBAL
+   ===================================================================== */
+
+/* ----- Variables ----- */
+:root {
+    /* Couleurs */
+    --color-green: #00AC66;
+    --color-text: #292929;
+    --color-grey: #A6A6A6;
+    --color-bg: #F5F3EF;
+    --color-bg-light: #FAF9F7;
+    --color-white: #FFFFFF;
+    --color-placeholder: #E5E5E5;
+
+    /* Polices */
+    --font-title: 'Playfair Display', serif;
+    --font-text: 'Inter', sans-serif;
+}
+
+/* ----- Reset ----- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ----- Base ----- */
+body {
+    font-family: var(--font-text);
+    font-size: 16px;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+}
+
+h1,
+h2 {
+    font-family: var(--font-title);
+    font-weight: 400;
+    line-height: 1;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+/* ----- Boutons ----- */
+.btn {
+    display: inline-block;
+    padding: 22px 36px;
+    border: 1px solid var(--color-green);
+    border-radius: 10px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.btnFull {
+    background-color: var(--color-green);
+    color: var(--color-white);
+}
+
+.btnEmpty {
+    background-color: transparent;
+    color: var(--color-green);
+}
+
+/* ----- Carte de livre (accueil + nos livres) ----- */
+.bookList {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 37px;
+}
+
+.bookCard {
+    width: 200px;
+    background-color: var(--color-white);
+}
+
+.bookCard img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    background-color: var(--color-placeholder);
+}
+
+.titleBook {
+    margin: 16px 14px 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.author {
+    margin: 6px 14px 0;
+    font-size: 14px;
+    color: var(--color-grey);
+}
+
+.sellBy {
+    margin: 22px 14px 18px;
+    font-size: 9px;
+    font-style: italic;
+    color: var(--color-grey);
+}
+
+
+/* =====================================================================
+   HOME
+   ===================================================================== */
+
+/* ----- Hero ----- */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    padding: 160px 20px 100px;
+}
+
+.heroText {
+    max-width: 330px;
+}
+
+.heroText p {
+    margin: 20px 0 50px;
+    font-size: 16px;
+    line-height: 1.2;
+}
+
+.heroPicture img {
+    width: 405px;
+    height: 540px;
+    object-fit: cover;
+    background-color: var(--color-placeholder);
+}
+
+.heroPicture figcaption {
+    margin-top: 10px;
+    font-size: 10px;
+    font-style: italic;
+    text-align: right;
+    color: var(--color-grey);
+}
+
+/* ----- Derniers livres ajoutés ----- */
+.lastAddBooksSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 20px;
+    background-color: var(--color-bg-light);
+}
+
+/* ----- Comment ça marche ? ----- */
+.howDoesItWorkSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 20px 70px;
+    text-align: center;
+}
+
+.howDoesItWorkSection>p {
+    max-width: 400px;
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+.howDoesItWork {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 36px;
+    margin: 40px 0 50px;
+    list-style: none;
+}
+
+.howDoesItWorkCard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 214px;
+    height: 139px;
+    padding: 20px 30px;
+    background-color: var(--color-white);
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+/* ----- Bannière ----- */
+.bannerPicture img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    background-color: var(--color-placeholder);
+}
+
+/* ----- Nos valeurs ----- */
+.ourValues {
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 100px 20px 80px;
+}
+
+.ourValues h2 {
+    margin-bottom: 40px;
+}
+
+.ourValues p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.ourValuesSignature {
+    display: flex;
+    justify-content: space-between;
+}
+
+.ourValuesSignature p {
+    font-size: 12px;
+    font-style: italic;
+    color: var(--color-grey);
+}
+
+.ourValuesSignature img {
+    width: 120px;
+}
+
+
+/* =====================================================================
+   LOGIN
+   ===================================================================== */
