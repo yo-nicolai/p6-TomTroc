@@ -122,6 +122,82 @@ h2 {
 
 
 /* =====================================================================
+   HEADER / FOOTER
+   ===================================================================== */
+
+/* ----- Header ----- */
+.header {
+    background-color: var(--color-bg);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    max-width: 1140px;
+    height: 80px;
+    margin: 0 auto;
+    font-size: 14px;
+}
+
+.nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+
+.navLeft {
+    gap: 45px;
+    margin-left: 80px;
+}
+
+.navRight {
+    gap: 57px;
+    margin-left: auto;
+    padding-left: 57px;
+    border-left: 1px solid var(--color-placeholder);
+}
+
+.nav a {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.nav .active {
+    font-weight: 600;
+}
+
+.badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--color-text);
+    color: var(--color-white);
+    font-size: 8px;
+    font-weight: 600;
+}
+
+/* ----- Footer ----- */
+.footer {
+    background-color: var(--color-white);
+}
+
+.footer ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 40px;
+    height: 61px;
+    padding-right: 45px;
+    list-style: none;
+    font-size: 12px;
+}
+
+
+/* =====================================================================
    HOME
    ===================================================================== */
 
