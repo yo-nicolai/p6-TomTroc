@@ -37,6 +37,16 @@ a {
     text-decoration: none;
 }
 
+button,
+input {
+    font: inherit;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
 /* ----- Base ----- */
 body {
     font-family: var(--font-text);
@@ -322,5 +332,61 @@ h2 {
 
 
 /* =====================================================================
-   LOGIN
+   CONNEXION / INSCRIPTION
    ===================================================================== */
+
+.connectionSection {
+    display: flex;
+    min-height: calc(100vh - 141px);
+}
+
+.connectionText {
+    width: 50%;
+    padding: 135px 20px 40px 150px;
+    background-color: var(--color-bg-light);
+}
+
+.connectionForm {
+    display: flex;
+    flex-direction: column;
+    width: 322px;
+    margin-top: 65px;
+}
+
+.connectionForm label {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: var(--color-grey);
+}
+
+.connectionForm input {
+    height: 50px;
+    margin-bottom: 35px;
+    padding: 0 15px;
+    border: 1px solid #F0F0F0;
+    border-radius: 6px;
+    background-color: var(--color-white);
+}
+
+.connectionLink {
+    margin-top: 37px;
+    font-size: 14px;
+}
+
+.connectionLink a {
+    text-decoration: underline;
+}
+
+.connectionPicture {
+    position: relative;
+    width: 50%;
+}
+
+.connectionPicture img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
