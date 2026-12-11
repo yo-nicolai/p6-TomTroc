@@ -14,6 +14,34 @@
 </head>
 
 <body>
+    <header class="header">
+        <nav class="nav">
+            <a class="logo" href="#">
+                <img src="/images/logo.png" alt="Tom Troc">
+            </a>
+            <ul class="navLeft">
+                <li><a class="active" href="#">Accueil</a></li>
+                <li><a href="#">Nos livres à l’échange</a></li>
+            </ul>
+            <ul class="navRight">
+                <li>
+                    <a href="#">
+                        <img src="/images/icon-message.svg" alt="">
+                        Messagerie
+                        <span class="badge">1</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="/images/icon-account.svg" alt="">
+                        Mon compte
+                    </a>
+                </li>
+                <li><a href="#">Connexion</a></li>
+            </ul>
+        </nav>
+    </header>
+
     <main>
         <section class="hero">
             <div class="heroText">
@@ -100,6 +128,15 @@
             </div>
         </section>
     </main>
+
+    <footer class="footer">
+        <ul>
+            <li><a href="#">Politique de confidentialité</a></li>
+            <li><a href="#">Mentions légales</a></li>
+            <li>Tom Troc©</li>
+            <li><img src="/images/logo-small.png" alt=""></li>
+        </ul>
+    </footer>
 </body>
 
 </html>
