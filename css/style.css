@@ -140,6 +140,10 @@ h2 {
     font-size: 9px;
 }
 
+.available {
+    background-color: #6DC5A1;
+}
+
 .notAvailable {
     background-color: #C56D6D;
 }
@@ -168,6 +172,26 @@ h2 {
 .whiteCard {
     border-radius: 20px;
     background-color: var(--color-white);
+}
+
+/* ----- Champs gris ----- */
+.formGrey label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: var(--color-grey);
+}
+
+.formGrey input {
+    display: block;
+    width: 100%;
+    height: 50px;
+    margin-bottom: 35px;
+    padding: 0 14px;
+    border: none;
+    border-radius: 5px;
+    background-color: #EDF2F6;
+    font-size: 14px;
 }
 
 
@@ -675,3 +699,71 @@ h2 {
     font-size: 12px;
     font-style: italic;
 }
+
+/* ----- Mon compte ----- */
+.myAccountSection {
+    min-height: calc(100vh - 141px);
+    padding: 70px calc((100% - 1140px) / 2) 100px;
+    background-color: var(--color-bg-light);
+}
+
+.myAccountSection h1 {
+    margin-bottom: 50px;
+}
+
+.myAccountTop {
+    display: flex;
+    align-items: flex-start;
+    gap: 29px;
+    margin-bottom: 29px;
+}
+
+.changeAvatar {
+    margin-top: 6px;
+    font-size: 14px;
+    color: var(--color-grey);
+    text-decoration: underline;
+}
+
+.myAccountTop hr {
+    margin-top: 40px;
+}
+
+.infoCard {
+    flex: 1;
+    padding: 50px 60px;
+}
+
+.infoTitle {
+    margin-bottom: 30px;
+    font-family: var(--font-text);
+    font-size: 16px;
+}
+
+.infoCard .btnEmpty {
+    width: 100%;
+    background-color: var(--color-bg);
+}
+
+.myAccountSection .bookTable {
+    width: 100%;
+}
+
+.myAccountSection th:nth-child(4) {
+    width: 250px;
+}
+
+.myAccountSection th:nth-child(5) {
+    width: 150px;
+}
+
+.editLink,
+.deleteLink {
+    margin-right: 30px;
+    text-decoration: underline;
+}
+
+.deleteLink {
+    color: #CB2D2D;
+}
+
