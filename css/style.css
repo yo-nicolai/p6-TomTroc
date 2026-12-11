@@ -164,6 +164,12 @@ h2 {
     object-fit: cover;
 }
 
+/* ----- Carte blanche ----- */
+.whiteCard {
+    border-radius: 20px;
+    background-color: var(--color-white);
+}
+
 
 /* =====================================================================
    HEADER / FOOTER
@@ -558,3 +564,114 @@ h2 {
     margin-top: 70px;
 }
 
+
+/* =====================================================================
+   PROFIL
+   ===================================================================== */
+
+.publicAccountSection {
+    display: flex;
+    align-items: flex-start;
+    gap: 29px;
+    min-height: calc(100vh - 141px);
+    padding: 103px calc((100% - 1140px) / 2) 100px;
+    background-color: var(--color-bg-light);
+}
+
+.profileCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 340px;
+    padding: 48px 0 56px;
+    text-align: center;
+}
+
+.profileCard .avatar {
+    width: 135px;
+    height: 135px;
+}
+
+.profileCard hr {
+    width: 242px;
+    margin: 69px 0 55px;
+    border: none;
+    border-top: 1px solid var(--color-bg);
+}
+
+.pseudo {
+    font-family: var(--font-title);
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.memberSince {
+    margin: 12px 0 24px;
+    font-size: 14px;
+    color: var(--color-grey);
+}
+
+.library {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 6px;
+    font-size: 14px;
+}
+
+.profileCard .btnEmpty {
+    margin-top: 40px;
+    background-color: var(--color-bg);
+}
+
+/* ----- Tableau des livres ----- */
+.bookTable {
+    flex: 1;
+    border-spacing: 0;
+    overflow: hidden;
+    font-size: 13px;
+    text-align: left;
+}
+
+.bookTable th {
+    padding: 30px 0 13px;
+    border-bottom: 1px solid var(--color-bg);
+}
+
+.bookTable td {
+    padding: 26px 0;
+}
+
+.bookTable th:first-child,
+.bookTable td:first-child {
+    padding-left: 66px;
+}
+
+.bookTable tbody tr:nth-child(even) {
+    background-color: #EDF2F6;
+}
+
+.bookTable td img {
+    width: 78px;
+    height: 78px;
+    object-fit: cover;
+}
+
+.bookTable th:nth-child(1) {
+    width: 224px;
+}
+
+.bookTable th:nth-child(2) {
+    width: 181px;
+}
+
+.bookTable th:nth-child(3) {
+    width: 175px;
+}
+
+.bookTable .descriptionTable {
+    width: 190px;
+    padding-right: 60px;
+    font-size: 12px;
+    font-style: italic;
+}
