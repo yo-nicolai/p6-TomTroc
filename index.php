@@ -18,6 +18,11 @@ try {
             $userController->showRegister();
             break;
 
+        case 'register':
+            $userController = new UserController();
+            $userController->register();
+            break;
+
         default:
             throw new Exception("La page demandée n'existe pas.");
     }

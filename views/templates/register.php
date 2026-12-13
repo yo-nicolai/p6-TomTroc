@@ -13,7 +13,9 @@
 
             <button class="btn btnFull" type="submit">S’inscrire</button>
         </form>
-        <p class="error"></p>
+        <?php if (!empty($errorMessage)) : ?>
+            <p class="error"><?= $errorMessage ?></p>
+        <?php endif; ?>
         <p class="connectionLink">Déjà inscrit ? <a href="#">Connectez-vous</a></p>
     </div>
     <div class="connectionPicture">
